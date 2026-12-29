@@ -94,3 +94,4 @@ Lucy no trae una voz fija. Ve a **Configuración → Accesibilidad → Texto a v
   <b>💜 Lucy — Tu asistente, siempre contigo 💜</b><br>
   <sub>D-C laboratory © 2026</sub>
 </p>
+> **Nota:** el `.gitignore` de este repositorio sigue el estándar universal de DC-LAB, adaptado a este proyecto conservando sus reglas específicas.
